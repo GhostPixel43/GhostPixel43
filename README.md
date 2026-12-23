@@ -1,16 +1,21 @@
-## Hi there 👋
+# Yo, I'm GhostPixel43
 
-<!--
-**GhostPixel43/GhostPixel43** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer · native Vietnamese, learning Catalan
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ⚡ I prefer tabs, but I will not fight you about it.
+- 🎯 Interested in debugging and Python
+- 🌱 Learning Japanese and Turkish
+- 📍 Based in Nantes, France
+- 💬 Ask me about CLI design
+- 📍 Around Nantes, France
+- 🔨 Building a weekend experiment
+- Into robotics and fishing
+- Collecting hobbies faster than time
+- Native Thai, conversational Danish
+- Kotlin
+- Python, Go & Rust
+- JavaScript
+- Go & Docker
+- Dart
+- C
+- Bash
